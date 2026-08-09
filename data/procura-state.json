@@ -1,0 +1,400 @@
+{
+  "products": [
+    {
+      "sku": "CLN-FLR-5L",
+      "name": "Neutral Floor Cleaner, 5 L",
+      "category": "Cleaning",
+      "brand": "Diversey",
+      "unit": "5 L can",
+      "price": 1060,
+      "gst": 18,
+      "moq": 1,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": [
+        "CLN-FLR-ECO"
+      ]
+    },
+    {
+      "sku": "CLN-FLR-ECO",
+      "name": "Eco Floor Cleaner, 5 L",
+      "category": "Cleaning",
+      "brand": "GreenClean",
+      "unit": "5 L can",
+      "price": 1180,
+      "gst": 18,
+      "moq": 1,
+      "leadTime": "2 days",
+      "stock": "In stock",
+      "alternatives": [
+        "CLN-FLR-5L"
+      ]
+    },
+    {
+      "sku": "CLN-BAG-120",
+      "name": "Garbage Bags, 120 micron",
+      "category": "Cleaning",
+      "brand": "Novo",
+      "unit": "pack of 50",
+      "price": 385,
+      "gst": 18,
+      "moq": 5,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": [
+        "CLN-BAG-90",
+        "CLN-BAG-BIO"
+      ]
+    },
+    {
+      "sku": "CLN-BAG-90",
+      "name": "Garbage Bags, 90 micron",
+      "category": "Cleaning",
+      "brand": "Novo",
+      "unit": "pack of 50",
+      "price": 320,
+      "gst": 18,
+      "moq": 5,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": [
+        "CLN-BAG-120",
+        "CLN-BAG-BIO"
+      ]
+    },
+    {
+      "sku": "CLN-BAG-BIO",
+      "name": "Garbage Bags, Biodegradable",
+      "category": "Cleaning",
+      "brand": "EcoPak",
+      "unit": "pack of 50",
+      "price": 460,
+      "gst": 18,
+      "moq": 5,
+      "leadTime": "3 days",
+      "stock": "Low stock",
+      "alternatives": [
+        "CLN-BAG-120"
+      ]
+    },
+    {
+      "sku": "CLN-HW-5L",
+      "name": "Liquid Handwash, 5 L",
+      "category": "Cleaning",
+      "brand": "Diversey",
+      "unit": "5 L can",
+      "price": 890,
+      "gst": 18,
+      "moq": 1,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": []
+    },
+    {
+      "sku": "PPR-TIS-24",
+      "name": "Tissue Carton, 24 rolls",
+      "category": "Paper Products",
+      "brand": "Origami",
+      "unit": "carton",
+      "price": 1050,
+      "gst": 12,
+      "moq": 1,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": []
+    },
+    {
+      "sku": "PPR-TWL",
+      "name": "Paper Towels, pack of 6",
+      "category": "Paper Products",
+      "brand": "Origami",
+      "unit": "pack of 6",
+      "price": 1180,
+      "gst": 12,
+      "moq": 1,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": []
+    },
+    {
+      "sku": "STA-PEN-50",
+      "name": "Ballpoint Pens, box of 50",
+      "category": "Stationery",
+      "brand": "Cello",
+      "unit": "box of 50",
+      "price": 650,
+      "gst": 12,
+      "moq": 1,
+      "leadTime": "2 days",
+      "stock": "In stock",
+      "alternatives": []
+    },
+    {
+      "sku": "STA-A4",
+      "name": "A4 Copier Paper, ream",
+      "category": "Stationery",
+      "brand": "JK",
+      "unit": "ream",
+      "price": 320,
+      "gst": 12,
+      "moq": 2,
+      "leadTime": "1 day",
+      "stock": "In stock",
+      "alternatives": []
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-happy-steps",
+      "name": "Happy Steps Preschool",
+      "initials": "HS",
+      "industry": "Preschool",
+      "gst": "06AACFH1234K1ZX",
+      "location": "Gurgaon",
+      "customerSince": "Apr 2026",
+      "contacts": [
+        {
+          "name": "Priya Sharma",
+          "role": "Admin Executive",
+          "phone": "+91 98110 22334"
+        }
+      ],
+      "paymentTerms": "UPI or bank transfer · 7 days",
+      "creditLimit": 60000,
+      "preferredBrands": [
+        "Diversey",
+        "Origami"
+      ],
+      "notes": "Delivery before noon preferred."
+    },
+    {
+      "id": "cust-northstar",
+      "name": "Northstar Academy",
+      "initials": "NA",
+      "industry": "School",
+      "gst": "06AACFN5678K1ZP",
+      "location": "Gurgaon",
+      "customerSince": "Jan 2025",
+      "contacts": [
+        {
+          "name": "Rakesh Verma",
+          "role": "Facility Manager",
+          "phone": "+91 98110 44556"
+        }
+      ],
+      "paymentTerms": "Credit · 15 days",
+      "creditLimit": 150000,
+      "preferredBrands": [
+        "Novo"
+      ],
+      "notes": "New office setup underway."
+    },
+    {
+      "id": "cust-little-roots",
+      "name": "Little Roots School",
+      "initials": "LR",
+      "industry": "School",
+      "gst": "06AACFL2233K1ZQ",
+      "location": "Faridabad",
+      "customerSince": "Aug 2024",
+      "contacts": [
+        {
+          "name": "Sunita Rao",
+          "role": "Admin",
+          "phone": "+91 98110 66778"
+        }
+      ],
+      "paymentTerms": "UPI or bank transfer · 7 days",
+      "creditLimit": 40000,
+      "preferredBrands": [
+        "Origami"
+      ],
+      "notes": "Monthly pantry restock customer."
+    },
+    {
+      "id": "cust-bloom",
+      "name": "Bloom Early Years",
+      "initials": "BE",
+      "industry": "Preschool",
+      "gst": "06AACFB3344K1ZR",
+      "location": "Gurgaon",
+      "customerSince": "Mar 2025",
+      "contacts": [
+        {
+          "name": "Anjali Mehta",
+          "role": "Owner",
+          "phone": "+91 98110 88990"
+        }
+      ],
+      "paymentTerms": "Cash on delivery",
+      "creditLimit": 25000,
+      "preferredBrands": [
+        "Diversey"
+      ],
+      "notes": "Payment overdue on last invoice."
+    },
+    {
+      "id": "cust-maple",
+      "name": "Maple Academy",
+      "initials": "MA",
+      "industry": "School",
+      "gst": "06AACFM4455K1ZS",
+      "location": "Gurgaon",
+      "customerSince": "Jun 2025",
+      "contacts": [
+        {
+          "name": "Deepak Nair",
+          "role": "Purchase Executive",
+          "phone": "+91 98110 11223"
+        }
+      ],
+      "paymentTerms": "UPI or bank transfer · 7 days",
+      "creditLimit": 45000,
+      "preferredBrands": [
+        "Diversey"
+      ],
+      "notes": "Reorders sanitizer roughly every 27 days."
+    },
+    {
+      "id": "cust-play-lab",
+      "name": "Play Lab",
+      "initials": "PL",
+      "industry": "Daycare",
+      "gst": "06AACFP5566K1ZT",
+      "location": "Gurgaon",
+      "customerSince": "Oct 2025",
+      "contacts": [
+        {
+          "name": "Kavita Joshi",
+          "role": "Facility Manager",
+          "phone": "+91 98110 33445"
+        }
+      ],
+      "paymentTerms": "UPI or bank transfer · 7 days",
+      "creditLimit": 30000,
+      "preferredBrands": [
+        "Origami"
+      ],
+      "notes": "Tissue cartons likely due."
+    },
+    {
+      "id": "cust-kidspace",
+      "name": "Kidspace",
+      "initials": "KS",
+      "industry": "Preschool",
+      "gst": "06AACFK6677K1ZU",
+      "location": "Gurgaon",
+      "customerSince": "Feb 2026",
+      "contacts": [
+        {
+          "name": "Ritu Kapoor",
+          "role": "Admin",
+          "phone": "+91 98110 55667"
+        }
+      ],
+      "paymentTerms": "UPI or bank transfer · 7 days",
+      "creditLimit": 20000,
+      "preferredBrands": [
+        "Novo"
+      ],
+      "notes": "Garbage bags high reorder likelihood."
+    }
+  ],
+  "quote": {
+    "number": "PR-1087",
+    "customerId": "cust-happy-steps",
+    "customer": "Happy Steps Preschool",
+    "initials": "HS",
+    "total": 16010,
+    "tax": 2443,
+    "discount": 0,
+    "paymentTerms": "UPI or bank transfer · 7 days",
+    "notes": "GST invoice included. Delivery before noon.",
+    "delivery": "Tomorrow, 10–12 AM",
+    "validUntil": "14 Jul",
+    "status": "draft",
+    "items": [
+      [
+        "Neutral Floor Cleaner, 5 L",
+        4,
+        4240
+      ],
+      [
+        "Garbage Bags, 120 micron",
+        10,
+        3850
+      ],
+      [
+        "Liquid Handwash, 5 L",
+        3,
+        2670
+      ],
+      [
+        "Tissue Carton, 24 rolls",
+        5,
+        5250
+      ]
+    ]
+  },
+  "queue": [
+    {
+      "id": "PR-1084",
+      "request": "New office setup",
+      "customer": "Northstar Academy",
+      "status": "Awaiting quote",
+      "type": "amber",
+      "value": 42800
+    },
+    {
+      "id": "PR-1079",
+      "request": "Monthly pantry",
+      "customer": "Little Roots School",
+      "status": "Supplier confirmation",
+      "type": "blue",
+      "value": 15640
+    },
+    {
+      "id": "PR-1073",
+      "request": "Cleaning restock",
+      "customer": "Bloom Early Years",
+      "status": "Payment overdue",
+      "type": "rose",
+      "value": 8950
+    }
+  ],
+  "order": {
+    "id": "ORD-2041",
+    "status": "awaiting_customer_approval",
+    "supplier": {
+      "name": "Metro Supplies",
+      "fillRate": "98%",
+      "leadTime": "1-day"
+    }
+  },
+  "reorders": [
+    {
+      "id": "reorder-maple",
+      "initials": "MA",
+      "shade": "green",
+      "customer": "Maple Academy",
+      "item": "Sanitizer · last ordered 25 days ago",
+      "sent": false
+    },
+    {
+      "id": "reorder-play",
+      "initials": "PL",
+      "shade": "purple",
+      "customer": "Play Lab",
+      "item": "Tissue cartons · likely due tomorrow",
+      "sent": false
+    },
+    {
+      "id": "reorder-kidspace",
+      "initials": "KS",
+      "shade": "orange",
+      "customer": "Kidspace",
+      "item": "Garbage bags · 92% reorder likelihood",
+      "sent": false
+    }
+  ]
+}

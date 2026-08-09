@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procura AI | Operations</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>nav a:focus-visible{outline:3px solid #c9f26e;outline-offset:2px;background:#2b5a50;color:#fff}nav a[aria-current="page"]{background:#2b5a50;color:#fff}</style>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">P</span><span>procura<span class="accent">ai</span></span></a>
+      <p class="workspace-label">Operations workspace</p>
+      <nav>
+        <a class="active" href="#overview" aria-current="page"><span>◫</span> Overview</a>
+        <a href="#orders"><span>□</span> Orders <b>12</b></a>
+        <a href="#customerDirectory"><span>◎</span> Customers</a>
+        <a href="#suppliers"><span>◇</span> Suppliers</a>
+        <a href="#payments" data-coming-soon><span>₹</span> Payments</a>
+        <a href="#insights"><span>↗</span> Insights</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="avatar">AV</div><div><strong>Amiy</strong><small>Founder</small></div><button aria-label="Settings">•••</button></div>
+    </aside>
+    <main>
+      <header>
+        <div><p class="eyebrow">Friday, 11 July</p><h1>Good morning, Amiy.</h1><p class="subhead">Here’s what needs your attention today.</p></div>
+        <div class="header-actions"><button class="icon-button" aria-label="Notifications">♧<i></i></button><button class="primary" id="newRequest">+ New request</button></div>
+      </header>
+      <section class="metrics" id="overview">
+        <article><div class="metric-top"><span>Today’s GMV</span><span class="trend">↗ 12.4%</span></div><strong id="gmvValue">₹84,520</strong><p>vs. ₹75,180 last Friday</p></article>
+        <article><div class="metric-top"><span>Orders in motion</span><span class="pill amber" id="actionCount">4 need action</span></div><strong id="ordersValue">24</strong><p id="ordersBreakdown">12 quotes · 8 fulfillment · 4 delivery</p></article>
+        <article><div class="metric-top"><span>Payments due</span><span class="pill rose">₹32,400</span></div><strong>7</strong><p>2 are past their due date</p></article>
+        <article><div class="metric-top"><span>Reorders due</span><span class="pill teal">High intent</span></div><strong>9</strong><p>3 customers likely need a reminder</p></article>
+      </section>
+      <section class="grid-main">
+        <section class="panel conversation" id="orders">
+          <div class="panel-title"><div><p class="eyebrow">Live request</p><h2>Order assistant</h2></div><span class="status-dot">AI reviewed</span></div>
+          <div class="customer-row"><div class="school-logo" id="customerInitials">HS</div><div><strong id="customerName">Happy Steps Preschool</strong><p id="customerMeta">Gurgaon · Customer since Apr 2026</p></div><button class="quiet" id="viewProfile">View profile →</button></div>
+          <div class="chat" id="chat">
+            <div class="message incoming">Need the same cleaning supplies as last month. Add 5 tissue cartons.<time>09:42</time></div>
+            <div class="intent-card"><div><span class="ai-label">PROCURA AI</span><strong>Repeat order detected</strong><p>Matched 4 items from order #PR-1048. Tissue quantity added.</p></div><span class="confidence">98% confident</span></div>
+            <div class="message outgoing">I found your June cleaning order and added 5 tissue cartons. I’ve prepared the best-value quote below.<time>09:43</time></div>
+          </div>
+          <div class="composer"><span>✦</span><input aria-label="Message" placeholder="Ask Procura or add an instruction…" /><button id="sendMessage">Send</button></div>
+        </section>
+        <section class="panel quote-panel">
+          <div class="panel-title"><div><p class="eyebrow" id="quoteNumber">Draft quote · PR-1087</p><h2><span id="quoteValue">₹16,010</span> <small>incl. GST</small></h2></div><button class="quote-menu">•••</button></div>
+          <div class="quote-meta"><span id="quoteValidity">Valid until 14 Jul</span><span id="quoteDelivery">Delivery: Tomorrow, 10–12 AM</span></div>
+          <div class="quote-items" id="quoteItems">
+            <div><span>Neutral Floor Cleaner, 5 L <small>× 4</small></span><strong>₹4,240</strong></div>
+            <div><span>Garbage Bags, 120 micron <small>× 10</small></span><strong>₹3,850</strong></div>
+            <div><span>Liquid Handwash, 5 L <small>× 3</small></span><strong>₹2,670</strong></div>
+            <div><span>Tissue Carton, 24 rolls <small>× 5</small></span><strong>₹5,250</strong></div>
+          </div>
+          <div class="recommendation"><span>✦</span><p><strong>One helpful addition</strong><br />Paper towels are frequently bought with this order. <a href="#">Add ₹1,180</a></p></div>
+          <div class="quote-details" aria-label="Quote commercial details" style="display:grid;gap:7px;padding:0 0 14px;font-size:10px;color:#73817a"><span style="display:flex;justify-content:space-between;gap:15px">Discount <strong id="quoteDiscount">₹0</strong></span><span style="display:flex;justify-content:space-between;gap:15px">Payment terms <strong id="quoteTerms">UPI or bank transfer · 7 days</strong></span><span style="display:flex;justify-content:space-between;gap:15px">Notes <strong id="quoteNotes">GST invoice included. Delivery before noon.</strong></span></div>
+          <div class="quote-total"><span>Subtotal <small id="quoteTax">GST ₹2,443 included</small></span><strong id="quoteTotal">₹16,010</strong></div>
+          <div class="quote-actions"><button class="secondary" id="editQuote">Edit quote</button><button class="primary" id="sendQuote">Send on WhatsApp</button></div>
+          <button class="secondary" id="approveQuote" style="width:100%;margin-top:9px" disabled>Awaiting customer approval</button>
+        </section>
+      </section>
+      <section class="lower-grid">
+        <section class="panel table-panel" id="priorityQueue"><div class="panel-title"><div><p class="eyebrow">Priority queue</p><h2>Needs your attention</h2></div><a href="#">View all →</a></div><table><thead><tr><th>REQUEST</th><th>CUSTOMER</th><th>STATUS</th><th>VALUE</th><th></th></tr></thead><tbody id="queueRows"></tbody></table></section>
+        <section class="panel reorder-panel" id="suppliers"><div class="panel-title"><div><p class="eyebrow">Fulfillment control</p><h2>Supplier allocation</h2></div><span class="tag amber" id="orderStatus">Awaiting approval</span></div><div class="reorder"><div class="initials green">MS</div><div><strong id="supplierName">Metro Supplies</strong><p id="supplierMeta">98% fill rate · 1-day lead time</p></div><button id="confirmSupplier" disabled>Confirm</button></div><p id="deliveryTimeline" style="margin:8px 0 13px;font-size:10px">Customer approval is required before supplier allocation.</p><div class="panel-title" id="insights"><div><p class="eyebrow">Procura intelligence</p><h2>Reorders due soon</h2></div><a href="#">Manage →</a></div><div id="reorderList"></div></section>
+      </section>
+      <section class="panel customer-directory" id="customerDirectory">
+        <div class="panel-title"><div><p class="eyebrow">Customer memory</p><h2>Customer directory</h2></div></div>
+        <div class="customer-grid" id="customerCards"></div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog id="requestDialog">
+      <form method="dialog" id="requestForm">
+        <div class="dialog-heading"><div><p class="eyebrow">New incoming request</p><h2>Create a quote draft</h2></div><button class="dialog-close" value="cancel" aria-label="Close">×</button></div>
+        <label>Customer<select id="requestCustomer" required></select></label>
+        <p class="customer-preview" id="customerPreview"></p>
+        <label>WhatsApp request<textarea id="requestText" required placeholder="e.g. Need 10 tissue cartons and floor cleaner for marble floors."></textarea></label>
+        <div class="line-items">
+          <p class="eyebrow">Products</p>
+          <div id="lineItemRows"></div>
+          <button type="button" class="secondary" id="addLineItem">+ Add item</button>
+          <div class="line-item-total">Estimated total (incl. GST) <strong id="lineItemTotal">₹0</strong></div>
+        </div>
+        <div class="dialog-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" value="default" id="createRequest">Create draft</button></div>
+      </form>
+    </dialog>
+    <dialog id="editDialog">
+      <form method="dialog" id="editForm">
+        <div class="dialog-heading"><div><p class="eyebrow">Quote update</p><h2>Update draft total</h2></div><button class="dialog-close" value="cancel" aria-label="Close">×</button></div>
+        <label>Quote total (including GST)<input id="editValue" type="number" min="1" required /></label>
+        <label>Delivery window<input id="editDelivery" type="text" required /></label>
+        <div class="dialog-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" value="default" id="saveQuote">Save changes</button></div>
+      </form>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
